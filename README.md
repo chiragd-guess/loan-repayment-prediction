@@ -21,7 +21,7 @@ The framework combines predictive modelling, explainable AI, fairness assessment
 
 ## Repository Structure
 
-\`\`\`
+```text
 loan-repayment-prediction/
 ├── analysis/
 ├── datasets/
@@ -37,9 +37,7 @@ loan-repayment-prediction/
     ├── repayment_drivers/
     ├── repayment_timeline/
     └── sensitivity_analysis/
-\`\`\`
-
----
+```
 
 ## Datasets
 
